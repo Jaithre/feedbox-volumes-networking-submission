@@ -1,0 +1,12 @@
+
+services:
+  api:
+    volumes:
+      - .:/app
+      - /app/node_modules
+    command: node --watch server.js
+
+  web:
+    volumes:
+      - ./client/index.html:/usr/share/nginx/html/index.html:ro
+
